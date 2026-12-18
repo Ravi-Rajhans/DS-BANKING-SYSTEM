@@ -1,0 +1,15 @@
+# Compiled output
+out/
+build/
+dist/
+*.class
+
+# Local database credentials
+db.properties
+
+# IDE / OS files
+.idea/
+*.iml
+nbproject/private/
+.DS_Store
+Thumbs.db
